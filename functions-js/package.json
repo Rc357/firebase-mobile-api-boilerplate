@@ -1,0 +1,30 @@
+{
+  "name": "firebase-mobile-api-functions-js",
+  "version": "1.0.0",
+  "description": "Firebase Functions v2 JavaScript boilerplate for mobile app APIs.",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": "22"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "serve": "firebase emulators:start --only auth,functions,firestore,pubsub,storage",
+    "shell": "firebase functions:shell",
+    "deploy": "firebase deploy --only functions:nodejs",
+    "logs": "firebase functions:log"
+  },
+  "dependencies": {
+    "cors": "latest",
+    "firebase-admin": "latest",
+    "firebase-functions": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@eslint/js": "latest",
+    "eslint": "latest",
+    "globals": "latest"
+  }
+}

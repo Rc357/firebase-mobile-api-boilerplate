@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "development": "your-project-dev",
+    "staging": "your-project-stg",
+    "production": "your-project-prod"
+  }
+}
